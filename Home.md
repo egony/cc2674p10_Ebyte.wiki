@@ -19,9 +19,10 @@
 - USB-UART чип CH340C (именно "C" в конце!)
 
 ![](https://github.com/egony/cc2674p10_Ebyte/blob/main/images/V7_cc2674_E72_rev1.0.png)
-![](https://github.com/egony/cc2674p10_Ebyte/blob/main/images/V7_cc2674_E72_rev1.0_Layout.png)
 
 Платы для корпуса VG-S48/AK-N-12 изготавливаются по этим [герберам](https://github.com/egony/cc2674p10_Ebyte/blob/main/files/V7_cc2674_E72_rev1.0_gerber.zip). Толщина платы - 1.2мм, можно и 1.6мм.
+
+![](https://github.com/egony/cc2674p10_Ebyte/blob/main/images/V7_cc2674_E72_rev1.0_Layout.png)
 
 Для работы со внешней антенной предполагается перерезание дорожек встроенной антенны и подпаивание SMA разъема непосредственно к ним. Дорожки, отмеченные красным, нужно удалить и зачистить места для пайки антенного разъема. Корпус в районе антенного разъема придется слегка подпилить. 
 
