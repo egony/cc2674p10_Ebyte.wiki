@@ -8,6 +8,8 @@
 
 В первый раз устройство прошивается **только** через jtag [аналогично чипу cc2538](https://modkam.ru/?p=1188), но следует выбрать чип **CC1354P10**. После первой прошивки через jtag возможна прошивка без использования программатора, с помощью встроенного в чип BSL - backdoor serial loader. Инструкция по прошивке - [на этой странице](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki/Flashing), но питоновский прошивальщик следует использовать [именно этот](https://github.com/egony/cc2674p10_Ebyte/tree/main/firmware/flash_tools). 
 
+## USB версия стика V7.
+
 Для сборки Zigbee координатора v7 помимо модуля и разъемов понадобятся:
 - C1,C2 - керамика 1206 (можно натянуть и 0805)
 - C3-C5 - керамика 0805 
@@ -17,8 +19,7 @@
 - USB-UART чип CH340C (именно "C" в конце!)
 
 ![](https://github.com/egony/cc2674p10_Ebyte/blob/main/images/V7_cc2674_E72_rev1.0.png)
-
-## USB версия стика V7.
+![](https://github.com/egony/cc2674p10_Ebyte/blob/main/images/V7_cc2674_E72_rev1.0_Layout.png)
 
 Платы для корпуса VG-S48/AK-N-12 изготавливаются по этим [герберам](https://github.com/egony/cc2674p10_Ebyte/blob/main/files/V7_cc2674_E72_rev1.0_gerber.zip). Толщина платы - 1.2мм, можно и 1.6мм.
 
